@@ -1,0 +1,6 @@
+line_controller:
+  ros__parameters:
+    speed: 0.35
+    kp: 1.8
+    kd: 0.12
+    max_turn: 2.5
