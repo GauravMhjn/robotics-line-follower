@@ -1,0 +1,19 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 220; 220; 220
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Track and robot
+      Enabled: true
+      Topic:
+        Value: /visualization
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Top Down
+      Scale: 80
